@@ -1,5 +1,7 @@
 # Gadget Deployment
-There are several ways to deploy a gadge in Jira Tool. For example, using the Jira App Market, in this case you need to have a `jar` file or producing a XML link. The command to install is: `atlas-run`.
+There are several ways to deploy a gadge in Jira Tool. For example, using the Jira App Market, in this case you need to have a `jar` file or producing a XML link. 
+
+The command to install is: `atlas-run`
 
 You can check if the gadget has been correctly deployed using the Manage addons and check if the gadget is in the list, the results should be similar to the following figure:
 ![](images/gadget_installed.PNG)
