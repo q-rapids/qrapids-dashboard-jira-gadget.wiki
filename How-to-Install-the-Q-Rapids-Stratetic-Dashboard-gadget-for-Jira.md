@@ -4,10 +4,12 @@ There are several ways to deploy a gadge in Jira Tool. For example, using the Ji
 The command to install is: `atlas-run`
 
 You can check if the gadget has been correctly deployed using the Manage addons and check if the gadget is in the list, the results should be similar to the following figure:
+
 ![](images/gadget_installed.PNG)
 
 # Adding the gatdget to a Jira Dashboard
 You need to find the gadget in the available gadgets list. You should identify the gadget by the Q-Rapids logo.
+
 ![](images/gadget_add.PNG)
 
 # Configuring the gadget
