@@ -1,17 +1,25 @@
-Instal·lació del gadget
-L'instal·lació del gadget es pot efectuar de diferents maneres, per exemple, mitjançant l'app market de Jira, utilitzan un fitxer amb extensió jar o fent ús de l'enllaç XML. En aquest cas, la comanda atlas-run farà la instal·lació. En totes les opcions esmentades anteriorment, es pot comprovar si el gadget s'hi ha instal·lat correctament. Per a efectuar aquesta comprovació, s'ha d'accedir a Manage addons i repassar la llista obtinguda. El resultat ha de ser semblant a la següent imatge:
+# Gadget Deployment
+There are several ways to deploy a gadge in Jira Tool. For example, using the Jira App Market, in this case you need to have a `jar` file or producing a XML link. The command to install is: `atlas-run`.
 
-Figura 1 Captura de pantalla de l'instalació del gadget.
-Afegir el gadget a un Dashboard de Jira
-Si el gadget s'hi ha instal·lat correctament, es pot afegir al dashboard de Jira. Aquesta acció és més senzilla, ja que simplement s'ha de buscar l'aplicació de Q-Rapids a llista obtinguda i afegir-la. A la figura es visualitza l'aplicació amb l'opció corresponent per afegir-la al dashboard de Jira.
+You can check if the gadget has been correctly deployed using the Manage addons and check if the gadget is in the list, the results should be similar to the following figure:
+![](images/gadget_installed.PNG)
 
-Figura 2 Captura de pantalla de l'agregació del gadget a un dashboard de Jira.
-Figura 3 Captura de pantalla de l'agregació del gadget a un dashboard de Jira.
-Configurar el gadget
-Un cop afegir el gadget, és el moment de configurar-lo per visualitzar la informació del \dashboardPunto Els camps de configuració del dashboard són: l'URL on està instal·lat el dashboard de Q-Rapids i el projecte. Les dades que es mostraran, són les del projecte seleccionat, aquesta informació ve de les crides al servei REST del dashboard.
+# Adding the gatdget to a Jira Dashboard
+You need to find the gadget in the available gadgets list. You should identify the gadget by the Q-Rapids logo.
+![](images/gadget_add.PNG)
 
-Figura 3 Captura de pantalla de la configuració del gadget.
-Eliminar el gadget d'un Dashboard de Jira
-Un dels requisits de l'eina selecciona que es van considerar important durant l'estudi de les eines candidates, és la possibilitat d'esborrar o eliminar el sistema instal·lat. Jira Software, facilita aquesta tasca. A la següent imatge es pot veure com es faria:
+# Configuring the gadget
+In order to have the gadget correctly working, you need to configure the project from where the data is going to be visualised. The Q-Rapids Strategic Dashoard has it own identifiers for the assessed projects.
 
-Figura 4 Captura de pantalla de l'eliminació del gadget.
+The attributes you need to configure are:
+* **dashboard URL**: URL where the dashboard is available
+* **project ID**: the ID used by the dashboard to identify the corresponding project, the project can be selected from a list of assessed project. If the list is empty is because the dashboard URL is not well configured.
+
+![](images/gadget_settings.PNG)
+
+# Removing the gadget from a Jira Dashboard
+
+The following image show how this gadget can be removed from a Jira Dashboard.
+
+![](images/gadget_remove.PNG)
+
